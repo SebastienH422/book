@@ -12,4 +12,4 @@ Je peux désormais rédiger mes pages en Markdown
 et profiter automatiquement du thème.
 
 ## Mes projets
-[lien vers mes projets](projects/main.md)
+[lien vers mes projets]({{ '/projects/main.html' | relative_url }})

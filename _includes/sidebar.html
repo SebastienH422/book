@@ -1,0 +1,28 @@
+<aside class="sidebar" aria-label="Navigation de la documentation">
+  <nav>
+    <a class="sidebar-home{% if page.url == '/' %} is-current{% endif %}" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Accueil</a>
+
+    <details class="nav-group" open>
+      <summary>Découvrir le site</summary>
+      <ul>
+        <li><a{% if page.url == '/about.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/about.html' | relative_url }}">À propos</a></li>
+      </ul>
+    </details>
+
+    <details class="nav-group"{% if page.url contains '/projects/' %} open{% endif %}>
+      <summary>Projets</summary>
+      <ul>
+        <li><a{% if page.url == '/projects/main.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/projects/main.html' | relative_url }}">Tous les projets</a></li>
+        <li><a{% if page.url == '/projects/min_max_regret.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/projects/min_max_regret.html' | relative_url }}">Min-max regret</a></li>
+      </ul>
+    </details>
+
+    <details class="nav-group"{% if page.url contains '/documentation/' %} open{% endif %}>
+      <summary>Documentation</summary>
+      <ul>
+        <li><a{% if page.url == '/documentation/installation.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/documentation/installation.html' | relative_url }}">Installation</a></li>
+        <li><a{% if page.url == '/documentation/utilisation.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/documentation/utilisation.html' | relative_url }}">Utilisation</a></li>
+      </ul>
+    </details>
+  </nav>
+</aside>

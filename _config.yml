@@ -1,4 +1,20 @@
+url: "https://sebastienh422.github.io"
+baseurl: "/book"
+
 theme: jekyll-theme-cayman
 
 title: Mon site
 description: Mon premier site GitHub Pages
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
