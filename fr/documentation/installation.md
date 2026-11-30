@@ -1,5 +1,8 @@
 ---
 title: Installation
+lang: fr
+translation_key: installation
+description: Informations pour consulter et modifier le site.
 ---
 
 # Installation

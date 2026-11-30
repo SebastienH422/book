@@ -1,8 +1,8 @@
 <footer class="site-footer">
   <div class="footer-inner">
-    <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
-    <nav aria-label="Liens de pied de page">
-      <a href="{{ '/' | relative_url }}">Accueil</a>
+    <span>© {{ site.time | date: "%Y" }} {{ messages.site_name }}</span>
+    <nav aria-label="{{ messages.footer_links }}">
+      <a href="{{ home_path | relative_url }}">{{ messages.footer_home }}</a>
       <a href="https://github.com/SebastienH422/book">GitHub</a>
     </nav>
   </div>

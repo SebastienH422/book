@@ -1,0 +1,48 @@
+fr:
+  site_name: Mon site
+  site_description: Mon premier site GitHub Pages.
+  nav_label: Navigation principale
+  nav_home: Accueil
+  nav_about: À propos
+  nav_projects: Projets
+  nav_documentation: Documentation
+  sidebar_label: Navigation de la documentation
+  sidebar_about_group: Découvrir le site
+  sidebar_projects_group: Projets
+  sidebar_all_projects: Tous les projets
+  sidebar_project_detail: Min-max regret
+  sidebar_documentation_group: Documentation
+  sidebar_installation: Installation
+  sidebar_usage: Utilisation
+  footer_links: Liens de pied de page
+  footer_home: Accueil
+  skip_to_content: Passer au contenu
+  language_switch: Choisir la langue
+  theme_to_light: Activer le thème clair
+  theme_to_dark: Activer le thème sombre
+  switch_to_french: Afficher le site en français
+  switch_to_english: Afficher le site en anglais
+en:
+  site_name: My site
+  site_description: My first GitHub Pages site.
+  nav_label: Main navigation
+  nav_home: Home
+  nav_about: About
+  nav_projects: Projects
+  nav_documentation: Documentation
+  sidebar_label: Documentation navigation
+  sidebar_about_group: About the site
+  sidebar_projects_group: Projects
+  sidebar_all_projects: All projects
+  sidebar_project_detail: Min-max regret
+  sidebar_documentation_group: Documentation
+  sidebar_installation: Installation
+  sidebar_usage: Usage
+  footer_links: Footer links
+  footer_home: Home
+  skip_to_content: Skip to content
+  language_switch: Choose language
+  theme_to_light: Switch to light theme
+  theme_to_dark: Switch to dark theme
+  switch_to_french: View the site in French
+  switch_to_english: View the site in English

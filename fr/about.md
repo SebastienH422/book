@@ -1,5 +1,8 @@
 ---
 title: À propos
+lang: fr
+translation_key: about
+description: À propos de ce site et de ses projets.
 ---
 
 # À propos

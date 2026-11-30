@@ -1,27 +1,28 @@
-<aside class="sidebar" aria-label="Navigation de la documentation">
+{% assign project_detail_path = locale_prefix | append: '/projects/min_max_regret.html' %}
+<aside class="sidebar" aria-label="{{ messages.sidebar_label }}">
   <nav>
-    <a class="sidebar-home{% if page.url == '/' %} is-current{% endif %}" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Accueil</a>
+    <a class="sidebar-home{% if page.url == home_path %} is-current{% endif %}" href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>{{ messages.nav_home }}</a>
 
     <details class="nav-group" open>
-      <summary>Découvrir le site</summary>
+      <summary>{{ messages.sidebar_about_group }}</summary>
       <ul>
-        <li><a{% if page.url == '/about.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/about.html' | relative_url }}">À propos</a></li>
+        <li><a{% if page.url == about_path %} class="is-current" aria-current="page"{% endif %} href="{{ about_path | relative_url }}">{{ messages.nav_about }}</a></li>
       </ul>
     </details>
 
     <details class="nav-group"{% if page.url contains '/projects/' %} open{% endif %}>
-      <summary>Projets</summary>
+      <summary>{{ messages.sidebar_projects_group }}</summary>
       <ul>
-        <li><a{% if page.url == '/projects/main.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/projects/main.html' | relative_url }}">Tous les projets</a></li>
-        <li><a{% if page.url == '/projects/min_max_regret.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/projects/min_max_regret.html' | relative_url }}">Min-max regret</a></li>
+        <li><a{% if page.url == projects_path %} class="is-current" aria-current="page"{% endif %} href="{{ projects_path | relative_url }}">{{ messages.sidebar_all_projects }}</a></li>
+        <li><a{% if page.url == project_detail_path %} class="is-current" aria-current="page"{% endif %} href="{{ project_detail_path | relative_url }}">{{ messages.sidebar_project_detail }}</a></li>
       </ul>
     </details>
 
     <details class="nav-group"{% if page.url contains '/documentation/' %} open{% endif %}>
-      <summary>Documentation</summary>
+      <summary>{{ messages.sidebar_documentation_group }}</summary>
       <ul>
-        <li><a{% if page.url == '/documentation/installation.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/documentation/installation.html' | relative_url }}">Installation</a></li>
-        <li><a{% if page.url == '/documentation/utilisation.html' %} class="is-current" aria-current="page"{% endif %} href="{{ '/documentation/utilisation.html' | relative_url }}">Utilisation</a></li>
+        <li><a{% if page.url == installation_path %} class="is-current" aria-current="page"{% endif %} href="{{ installation_path | relative_url }}">{{ messages.sidebar_installation }}</a></li>
+        <li><a{% if page.url == usage_path %} class="is-current" aria-current="page"{% endif %} href="{{ usage_path | relative_url }}">{{ messages.sidebar_usage }}</a></li>
       </ul>
     </details>
   </nav>

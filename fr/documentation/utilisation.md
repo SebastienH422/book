@@ -1,5 +1,8 @@
 ---
 title: Utilisation
+lang: fr
+translation_key: usage
+description: Guide de rédaction des pages Markdown et des formules.
 ---
 
 # Utilisation

@@ -1,26 +1,58 @@
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — accueil">
-      <span class="brand-mark" aria-hidden="true">{{ site.title | slice: 0 | upcase }}</span>
-      <span class="brand-name">{{ site.title }}</span>
+    {% assign french_page = site.pages | where: 'translation_key', page.translation_key | where: 'lang', 'fr' | first %}
+    {% assign english_page = site.pages | where: 'translation_key', page.translation_key | where: 'lang', 'en' | first %}
+    {% assign french_href = '/' %}
+    {% assign english_href = '/en/' %}
+    {% if french_page %}
+      {% assign french_href = french_page.url %}
+    {% endif %}
+    {% if english_page %}
+      {% assign english_href = english_page.url %}
+    {% endif %}
+    <a class="brand" href="{{ home_path | relative_url }}" aria-label="{{ messages.site_name }} — {{ messages.nav_home }}">
+      <span class="brand-mark" aria-hidden="true">{{ messages.site_name | slice: 0 | upcase }}</span>
+      <span class="brand-name">{{ messages.site_name }}</span>
     </a>
-    <nav class="header-nav" aria-label="Navigation principale">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
-        Accueil
-      </a>
-      <a href="{{ '/about.html' | relative_url }}"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>
-        À propos
-      </a>
-      <a href="{{ '/projects/main.html' | relative_url }}"{% if page.url == '/projects/main.html' %} aria-current="page"{% endif %}>
-        Projets
-      </a>
-      <a href="{{ '/documentation/installation.html' | relative_url }}"{% if page.url contains '/documentation/' %} aria-current="page"{% endif %}>
-        Documentation
-      </a>
-<<<<<<< HEAD
-      
-=======
->>>>>>> 63c6459 (/)
-    </nav>
+    <div class="header-controls">
+      <nav class="header-nav" aria-label="{{ messages.nav_label }}">
+        <a href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>{{ messages.nav_home }}</a>
+        <a href="{{ about_path | relative_url }}"{% if page.url == about_path %} aria-current="page"{% endif %}>{{ messages.nav_about }}</a>
+        <a href="{{ projects_path | relative_url }}"{% if page.url == projects_path %} aria-current="page"{% endif %}>{{ messages.nav_projects }}</a>
+        <a href="{{ installation_path | relative_url }}"{% if page.url contains '/documentation/' %} aria-current="page"{% endif %}>{{ messages.nav_documentation }}</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="{{ messages.language_switch }}">
+          <a class="language-link{% if current_lang == 'fr' %} is-active{% endif %}"
+             href="{{ french_href | relative_url }}"
+             lang="fr"
+             hreflang="fr"
+             aria-label="{{ messages.switch_to_french }}"
+             title="{{ messages.switch_to_french }}"{% if current_lang == 'fr' %} aria-current="page"{% endif %}>🇫🇷</a>
+          <a class="language-link{% if current_lang == 'en' %} is-active{% endif %}"
+             href="{{ english_href | relative_url }}"
+             lang="en"
+             hreflang="en"
+             aria-label="{{ messages.switch_to_english }}"
+             title="{{ messages.switch_to_english }}"{% if current_lang == 'en' %} aria-current="page"{% endif %}>🇬🇧</a>
+        </div>
+        <button class="theme-toggle"
+                type="button"
+                data-theme-toggle
+                data-label-light="{{ messages.theme_to_light }}"
+                data-label-dark="{{ messages.theme_to_dark }}"
+                aria-label="{{ messages.theme_to_dark }}"
+                title="{{ messages.theme_to_dark }}"
+                aria-pressed="false">
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+          </svg>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/>
+          </svg>
+        </button>
+      </div>
+    </div>
   </div>
 </header>

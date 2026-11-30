@@ -1,11 +1,40 @@
+{% assign current_lang = page.lang | default: 'fr' %}
+{% assign messages = site.data.i18n[current_lang] %}
+{% assign locale_prefix = '/fr' %}
+{% assign home_path = '/' %}
+{% if current_lang == 'en' %}
+  {% assign locale_prefix = '/en' %}
+  {% assign home_path = '/en/' %}
+{% endif %}
+{% assign about_path = locale_prefix | append: '/about.html' %}
+{% assign projects_path = locale_prefix | append: '/projects/main.html' %}
+{% assign installation_path = locale_prefix | append: '/documentation/installation.html' %}
+{% assign usage_path = locale_prefix | append: '/documentation/' %}
+{% if current_lang == 'en' %}
+  {% assign usage_path = usage_path | append: 'usage.html' %}
+{% else %}
+  {% assign usage_path = usage_path | append: 'utilisation.html' %}
+{% endif %}
 <!doctype html>
-<html lang="{{ page.lang | default: site.lang | default: 'fr' }}">
+<html lang="{{ current_lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="color-scheme" content="light dark">
+    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ messages.site_name }}</title>
+    <meta name="description" content="{{ page.description | default: messages.site_description | escape }}">
+    <script>
+      (() => {
+        const savedTheme = window.localStorage.getItem('book-theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme =
+          savedTheme === 'light' || savedTheme === 'dark'
+            ? savedTheme
+            : prefersDark ? 'dark' : 'light';
+      })();
+    </script>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({
         tex2jax: {
@@ -18,7 +47,7 @@
     <script async src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Passer au contenu</a>
+    <a class="skip-link" href="#main-content">{{ messages.skip_to_content }}</a>
     {% include header.html %}
     <div class="page-shell">
       {% include sidebar.html %}

@@ -1,3 +1,0 @@
-# Min-max regret
-
-blablabla
