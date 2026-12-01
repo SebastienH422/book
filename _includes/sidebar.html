@@ -6,6 +6,9 @@
     <span class="sidebar-home{% if page.url == home_path %} is-current{% endif %}">
       {{ messages.name }}
     </span>
+    <span class="sidebar-home{% if page.url == home_path %} is-current{% endif %}">
+      {{ messages.skills }}
+    </span>
 
     <a class="sidebar-home{% if page.url == home_path %} is-current{% endif %}" href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>
       {{ messages.nav_home }}
