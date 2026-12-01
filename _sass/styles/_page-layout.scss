@@ -13,7 +13,7 @@
   // Ajoute de l'espace autour de la zone principale.
   padding: 2.5rem 1.5rem 4rem;
   // Reserve une colonne laterale et une colonne d'article adaptable.
-  grid-template-columns: 230px minmax(0, 1fr);
+  grid-template-columns: 200px minmax(0, 1fr);
   // Separe la navigation laterale du contenu principal.
   gap: 3rem;
 }
