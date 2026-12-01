@@ -7,4 +7,5 @@ description: Présentation du projet Min-max regret.
 
 # Min-max regret
 
-blablabla
+blablabla\
+autre blabla
