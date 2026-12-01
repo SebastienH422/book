@@ -9,23 +9,43 @@
     <details class="nav-group" open>
       <summary>{{ messages.sidebar_about_group }}</summary>
       <ul>
-        <li><a{% if page.url == about_path %} class="is-current" aria-current="page"{% endif %} href="{{ about_path | relative_url }}">{{ messages.nav_about }}</a></li>
+        <li>
+          <a{% if page.url == about_path %} class="is-current" aria-current="page"{% endif %} href="{{ about_path | relative_url }}">
+            {{ messages.nav_about }}
+          </a>
+        </li>
       </ul>
     </details>
 
     <details class="nav-group"{% if page.url contains '/projects/' %} open{% endif %}>
       <summary>{{ messages.sidebar_projects_group }}</summary>
       <ul>
-        <li><a{% if page.url == projects_path %} class="is-current" aria-current="page"{% endif %} href="{{ projects_path | relative_url }}">{{ messages.sidebar_all_projects }}</a></li>
-        <li><a{% if page.url == project_detail_path %} class="is-current" aria-current="page"{% endif %} href="{{ project_detail_path | relative_url }}">{{ messages.sidebar_project_detail }}</a></li>
+        <li>
+          <a{% if page.url == projects_path %} class="is-current" aria-current="page"{% endif %} href="{{ projects_path | relative_url }}">
+            {{ messages.sidebar_all_projects }}
+          </a>
+        </li>
+        <li>
+          <a{% if page.url == project_detail_path %} class="is-current" aria-current="page"{% endif %} href="{{ project_detail_path | relative_url }}">
+            {{ messages.sidebar_project_detail }}
+          </a>
+        </li>
       </ul>
     </details>
 
     <details class="nav-group"{% if page.url contains '/documentation/' %} open{% endif %}>
       <summary>{{ messages.sidebar_documentation_group }}</summary>
       <ul>
-        <li><a{% if page.url == installation_path %} class="is-current" aria-current="page"{% endif %} href="{{ installation_path | relative_url }}">{{ messages.sidebar_installation }}</a></li>
-        <li><a{% if page.url == usage_path %} class="is-current" aria-current="page"{% endif %} href="{{ usage_path | relative_url }}">{{ messages.sidebar_usage }}</a></li>
+        <li>
+          <a{% if page.url == installation_path %} class="is-current" aria-current="page"{% endif %} href="{{ installation_path | relative_url }}">
+            {{ messages.sidebar_installation }}
+          </a>
+        </li>
+        <li>
+          <a{% if page.url == usage_path %} class="is-current" aria-current="page"{% endif %} href="{{ usage_path | relative_url }}">
+            {{ messages.sidebar_usage }}
+          </a>
+        </li>
       </ul>
     </details>
   </nav>
