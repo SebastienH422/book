@@ -47,6 +47,8 @@
 .sidebar-photo {
   // Definit la largeur de la photo de profil laterale.
   width: 150px;
+  // Empeche la photo de depasser la largeur disponible dans la colonne.
+  max-width: 100%;
   // Definit la hauteur de la photo de profil laterale.
   height: 200px;
   // Recadre la photo sans la deformer.

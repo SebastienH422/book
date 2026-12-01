@@ -2,6 +2,11 @@
 <aside class="sidebar" aria-label="{{ messages.sidebar_label }}">
   <nav>
     <img class="sidebar-photo" src="{{ '/assets/images/img_profil.jpg' | relative_url }}" alt="Description de la photo">
+    
+    <span class="sidebar-home{% if page.url == home_path %} is-current{% endif %}">
+      {{ messages.name }}
+    </span>
+
     <a class="sidebar-home{% if page.url == home_path %} is-current{% endif %}" href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>
       {{ messages.nav_home }}
     </a>

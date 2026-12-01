@@ -17,8 +17,8 @@
   }
 
   .page-shell {
-    // Conserve la colonne laterale reduite de 25 % sur les ecrans moyens.
-    grid-template-columns: 150px minmax(0, 1fr);
+    // Conserve la colonne laterale a 112,5 px sur les ecrans moyens.
+    grid-template-columns: 112.5px minmax(0, 1fr);
     // Resserre l'espace entre la barre laterale et l'article.
     gap: 2rem;
   }
