@@ -6,11 +6,13 @@ $sidebar-large-screen-breakpoint: 1200px;
 
 :root {
   // Largeur du sidebar par defaut, en pixels.
-  --sidebar-width-default: 112.5px;
+  --sidebar-width-default: 180px;
   // Largeur du sidebar sous le seuil petit ecran, en pourcentage de la fenetre.
-  --sidebar-width-small: 30%;
+  --sidebar-width-small: 37%;
   // Largeur du sidebar au-dessus du seuil grand ecran, en pourcentage de la fenetre.
-  --sidebar-width-large: 10%;
+  --sidebar-width-large: 15%;
+  // Marge entre le bord gauche de l'ecran et le sidebar, en pourcentage.
+  --sidebar-margin-left: 5%;
   // Largeur active en l'absence de surcharge responsive.
   --sidebar-width: var(--sidebar-width-default);
 }
@@ -35,6 +37,8 @@ $sidebar-large-screen-breakpoint: 1200px;
   align-self: stretch;
   // Autorise la colonne a rester a la largeur definie meme si ses liens sont longs.
   min-width: 0;
+  // Decale le sidebar de la marge gauche configurable en pourcentage.
+  margin-left: var(--sidebar-margin-left);
   // Ajoute un retrait interieur autour de la navigation.
   padding: 0.5rem 1rem 0.5rem 0;
   // Separe la navigation du contenu principal par une bordure.
