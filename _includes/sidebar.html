@@ -1,7 +1,10 @@
 {% assign project_detail_path = locale_prefix | append: '/projects/min_max_regret.html' %}
 <aside class="sidebar" aria-label="{{ messages.sidebar_label }}">
   <nav>
-    <a class="sidebar-home{% if page.url == home_path %} is-current{% endif %}" href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>{{ messages.nav_home }}</a>
+    <img class="sidebar-photo" src="{{ '/assets/images/img_profil.jpg' | relative_url }}" alt="Description de la photo">
+    <a class="sidebar-home{% if page.url == home_path %} is-current{% endif %}" href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>
+      {{ messages.nav_home }}
+    </a>
 
     <details class="nav-group" open>
       <summary>{{ messages.sidebar_about_group }}</summary>
