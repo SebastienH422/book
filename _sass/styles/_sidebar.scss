@@ -12,7 +12,7 @@ $sidebar-large-screen-breakpoint: 1200px;
   // Largeur du sidebar au-dessus du seuil grand ecran, en pourcentage de la fenetre.
   --sidebar-width-large: 15%;
   // Marge entre le bord gauche de l'ecran et le sidebar, en pourcentage.
-  --sidebar-margin-left: 5%;
+  --sidebar-margin-left: 10%;
   // Largeur active en l'absence de surcharge responsive.
   --sidebar-width: var(--sidebar-width-default);
 }
@@ -79,6 +79,26 @@ $sidebar-large-screen-breakpoint: 1200px;
 .sidebar-home {
   // Separe le lien d'accueil des groupes de navigation.
   margin-bottom: 0.4rem;
+}
+
+.sidebar-name {
+  /* Place le nom sur sa propre ligne dans la navigation latérale. */
+  display: block;
+  /* Police du nom. */
+  font-family: inherit;
+  /* Taille de la police. */
+  font-size: 1.4rem;
+  /* Met le nom en gras. */
+  font-weight: bold;
+}
+
+.sidebar-skills {
+  /* Place la liste des compétences sur sa propre ligne. */
+  display: block;
+  /* Police des compétences. */
+  font-family: inherit;
+  /* Taille de la police. */
+  font-size: 0.9rem;
 }
 
 .sidebar-photo {
