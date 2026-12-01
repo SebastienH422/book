@@ -1,0 +1,25 @@
+// Apparence et disposition du pied de page.
+.site-footer {
+  // Applique la couleur de texte dediee au pied de page.
+  color: var(--footer-text);
+  // Applique le fond dedie au pied de page.
+  background: var(--footer-bg);
+  // Affiche le pied de page legerement plus petit que le texte courant.
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  nav {
+    // Place les liens du pied de page sur une ligne flexible.
+    display: flex;
+    // Autorise les liens a passer a la ligne sur petit ecran.
+    flex-wrap: wrap;
+    // Espace les liens horizontalement et verticalement.
+    gap: 0.5rem 1rem;
+  }
+
+  a {
+    // Affiche les liens avec la couleur de texte du pied de page.
+    color: var(--footer-text);
+  }
+}

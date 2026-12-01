@@ -1,0 +1,89 @@
+// Navigation laterale : liens, photo et groupes repliables.
+.sidebar {
+  // Aligne la barre laterale sur le haut de son contenu.
+  align-self: start;
+  // Ajoute un retrait interieur autour de la navigation.
+  padding: 0.5rem 1rem 0.5rem 0;
+  // Separe la navigation du contenu principal par une bordure.
+  border-right: 1px solid var(--border);
+  // Affiche le texte lateral legerement plus petit que le texte principal.
+  font-size: 0.94rem;
+
+  a {
+    // Affiche chaque lien lateral sur sa propre ligne.
+    display: block;
+    // Agrandit la zone cliquable de chaque lien.
+    padding: 0.35rem 0.65rem;
+    // Arrondit les coins des liens lateraux.
+    border-radius: 0.35rem;
+    // Affiche les liens inactifs dans la couleur secondaire.
+    color: var(--muted);
+    // Retire le soulignement des liens de navigation.
+    text-decoration: none;
+
+    &:hover {
+      // Accentue le lien lateral survole.
+      color: var(--link-hover);
+      // Ajoute un fond discret sous le lien survole.
+      background: var(--surface);
+    }
+
+    &.is-current {
+      // Met en evidence le texte du lien correspondant a la page.
+      color: var(--active-text);
+      // Met en evidence le fond du lien correspondant a la page.
+      background: var(--active-bg);
+      // Renforce le poids du lien correspondant a la page.
+      font-weight: 650;
+    }
+  }
+}
+
+.sidebar-home {
+  // Separe le lien d'accueil des groupes de navigation.
+  margin-bottom: 0.4rem;
+}
+
+.sidebar-photo {
+  // Definit la largeur de la photo de profil laterale.
+  width: 150px;
+  // Definit la hauteur de la photo de profil laterale.
+  height: 200px;
+  // Recadre la photo sans la deformer.
+  object-fit: cover;
+  // Arrondit fortement la photo.
+  border-radius: 50%;
+  // Place la photo sur sa propre ligne.
+  display: block;
+  // Centre la photo et lui donne une marge verticale.
+  margin: 15px auto;
+}
+
+.nav-group {
+  // Espace verticalement les groupes de liens repliables.
+  margin: 0.25rem 0;
+
+  summary {
+    // Agrandit la zone cliquable du titre de groupe.
+    padding: 0.45rem 0.65rem;
+    // Utilise la couleur de texte principale du theme.
+    color: var(--text);
+    // Signale que le titre peut ouvrir ou fermer le groupe.
+    cursor: pointer;
+    // Met en valeur le titre du groupe.
+    font-weight: 650;
+    // Place le marqueur natif du groupe dans le texte.
+    list-style-position: inside;
+  }
+
+  ul {
+    // Separe les liens du titre du groupe.
+    margin: 0 0 0.55rem 0.75rem;
+    // Retire le retrait natif de la liste.
+    padding: 0;
+    // Trace une ligne de repere le long des liens du groupe.
+    border-left: 1px solid var(--border);
+    // Retire les puces de la liste de navigation.
+    list-style: none;
+  }
+}

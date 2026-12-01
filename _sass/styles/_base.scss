@@ -1,0 +1,41 @@
+// Regles generales appliquees a toute la page.
+* {
+  // Inclut bordures et marges internes dans les dimensions calculees.
+  box-sizing: border-box;
+}
+
+html {
+  // Anime le defilement lors des liens vers une ancre.
+  scroll-behavior: smooth;
+}
+
+body {
+  // Supprime la marge native autour de la page.
+  margin: 0;
+  // Applique la couleur de texte generale du theme.
+  color: var(--text);
+  // Applique le fond general du theme.
+  background: var(--page-bg);
+  // Utilise une police systeme disponible sur l'appareil.
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  // Fixe la taille de base du texte.
+  font-size: 16px;
+  // Regle l'espacement vertical general du texte.
+  line-height: 1.7;
+  // Adoucit les changements de fond et de texte lors du changement de theme.
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+a {
+  // Applique la couleur generale des liens.
+  color: var(--link);
+  // Definit l'epaisseur du soulignement des liens.
+  text-decoration-thickness: 1px;
+  // Eloigne le soulignement du texte pour le rendre lisible.
+  text-underline-offset: 0.18em;
+
+  &:hover {
+    // Change la couleur des liens au survol.
+    color: var(--link-hover);
+  }
+}

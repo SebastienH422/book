@@ -1,0 +1,137 @@
+// Zone principale : typographie, medias, tableaux et blocs de code de l'article.
+.content {
+  // Autorise la colonne d'article a retrecir sans debordement.
+  min-width: 0;
+  // Limite la largeur de lecture de l'article.
+  max-width: 850px;
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    // Espace les titres du contenu et les paragraphes environnants.
+    margin: 1.8em 0 0.65em;
+    // Utilise la couleur de titre du theme.
+    color: var(--heading);
+    // Resserre l'interligne pour les titres.
+    line-height: 1.25;
+  }
+
+  h1 {
+    // Retire la marge haute au titre principal.
+    margin-top: 0;
+    // Donne au titre principal une taille bien visible.
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    // Ajoute un espace sous les titres de niveau deux.
+    padding-bottom: 0.35rem;
+    // Separe visuellement le titre de la suite de l'article.
+    border-bottom: 1px solid var(--border);
+    // Definit la taille des titres de niveau deux.
+    font-size: 1.65rem;
+  }
+
+  p,
+  ul,
+  ol {
+    // Separe les paragraphes et les listes qui se suivent.
+    margin: 0 0 1.1rem;
+  }
+
+  img {
+    // Empeche les images de depasser la largeur de l'article.
+    max-width: 100%;
+    // Conserve les proportions d'origine des images.
+    height: auto;
+    // Arrondit legerement les coins des images de l'article.
+    border-radius: 0.4rem;
+  }
+
+  table {
+    // Permet de faire defiler horizontalement un tableau trop large.
+    display: block;
+    // Etire le tableau jusqu'a la largeur de l'article.
+    width: 100%;
+    // Espace le tableau du texte qui le precede ou le suit.
+    margin: 1.5rem 0;
+    // Active le defilement horizontal si le tableau deborde.
+    overflow-x: auto;
+    // Fusionne les bordures adjacentes des cellules.
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    // Ajoute de l'espace interieur aux cellules du tableau.
+    padding: 0.65rem 0.85rem;
+    // Dessine une bordure autour de chaque cellule.
+    border: 1px solid var(--border);
+    // Aligne le contenu des cellules a gauche.
+    text-align: left;
+  }
+
+  th {
+    // Distingue le texte des en-tetes de colonnes.
+    color: var(--heading);
+    // Distingue le fond des en-tetes de colonnes.
+    background: var(--surface);
+  }
+
+  blockquote {
+    // Espace la citation des autres elements de l'article.
+    margin: 1.5rem 0;
+    // Ajoute un retrait interieur au texte de la citation.
+    padding: 0.75rem 1rem;
+    // Marque le cote de la citation avec la couleur des liens.
+    border-left: 4px solid var(--link);
+    // Applique un fond discret a la citation.
+    background: var(--surface);
+    // Affiche la citation avec la couleur secondaire du theme.
+    color: var(--muted);
+  }
+
+  pre {
+    // Espace les blocs de code des autres elements.
+    margin: 1.4rem 0;
+    // Ajoute un retrait interieur au bloc de code.
+    padding: 1rem 1.2rem;
+    // Permet le defilement horizontal du code long.
+    overflow-x: auto;
+    // Encadre le bloc de code.
+    border: 1px solid var(--border);
+    // Arrondit les coins du bloc de code.
+    border-radius: 0.5rem;
+    // Distingue le fond du bloc de code du reste de l'article.
+    background: var(--surface-raised);
+    // Utilise la couleur dediee au texte de code.
+    color: var(--code-text);
+    // Affiche le code legerement plus petit que le texte courant.
+    font-size: 0.9rem;
+    // Regle l'interligne pour faciliter la lecture du code.
+    line-height: 1.55;
+  }
+
+  code {
+    // Separe visuellement le code en ligne du texte environnant.
+    padding: 0.12em 0.3em;
+    // Arrondit legerement le fond du code en ligne.
+    border-radius: 0.25rem;
+    // Applique le fond distinctif aux fragments de code.
+    background: var(--surface-raised);
+    // Utilise la couleur dediee au texte de code.
+    color: var(--code-text);
+    // Prefere une police a chasse fixe pour le code.
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    // Reduit legerement la taille du code en ligne.
+    font-size: 0.9em;
+  }
+
+  pre code {
+    // Retire le retrait supplementaire du code deja dans un bloc.
+    padding: 0;
+    // Laisse le fond du bloc previsible autour du code.
+    background: transparent;
+  }
+}

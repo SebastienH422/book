@@ -1,0 +1,91 @@
+// Ajustements de disposition pour les ecrans de largeur moyenne.
+@media (max-width: 900px) {
+  .header-inner {
+    // Aligne le contenu de l'en-tete sur le haut quand il se replie.
+    align-items: flex-start;
+    // Autorise les elements de l'en-tete a passer sur plusieurs lignes.
+    flex-wrap: wrap;
+    // Resserre l'espace entre les lignes de l'en-tete.
+    gap: 0.8rem;
+  }
+
+  .header-controls {
+    // Etire les commandes sur toute la largeur disponible.
+    flex: 1 1 100%;
+    // Ecarte la navigation des commandes sur la ligne.
+    justify-content: space-between;
+  }
+
+  .page-shell {
+    // Reduit la largeur reservee a la barre laterale.
+    grid-template-columns: 200px minmax(0, 1fr);
+    // Resserre l'espace entre la barre laterale et l'article.
+    gap: 2rem;
+  }
+}
+
+// Ajustements pour les telephones et les petits ecrans.
+@media (max-width: 680px) {
+  .header-inner {
+    // Reduit les marges interieures de l'en-tete sur petit ecran.
+    padding: 0.8rem 1rem;
+  }
+
+  .header-controls {
+    // Aligne les commandes au debut de leur colonne.
+    align-items: flex-start;
+    // Empile les commandes en inversant leur ordre visuel.
+    flex-direction: column-reverse;
+    // Resserre l'espace entre les commandes empilees.
+    gap: 0.55rem;
+  }
+
+  .header-actions {
+    // Aligne les commandes de langue et de theme a droite.
+    align-self: flex-end;
+  }
+
+  .header-nav {
+    // Resserre l'espacement entre les liens de navigation.
+    gap: 0.25rem 0.9rem;
+  }
+
+  .page-shell {
+    // Laisse la hauteur de la zone principale s'adapter au contenu.
+    min-height: auto;
+    // Reduit les marges interieures de la page sur petit ecran.
+    padding: 1.5rem 1rem 2.5rem;
+    // Empile la barre laterale et l'article dans une seule colonne.
+    grid-template-columns: minmax(0, 1fr);
+    // Definit un espacement compact entre les zones empilees.
+    gap: 1.5rem;
+  }
+
+  .content h1 {
+    // Reduit la taille du titre principal sur petit ecran.
+    font-size: 2rem;
+  }
+
+  .sidebar {
+    // Retire les marges laterales et garde un espacement sous la navigation.
+    padding: 0 0 1rem;
+    // Retire la bordure laterale qui n'est plus adaptee a une colonne.
+    border-right: 0;
+    // Separe la navigation de l'article par une bordure horizontale.
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-group ul {
+    // Augmente le retrait des liens imbriques sur petit ecran.
+    margin-left: 1rem;
+  }
+
+  .footer-inner {
+    // Aligne les elements du pied de page au debut de leur colonne.
+    align-items: flex-start;
+    // Empile le texte et les liens du pied de page.
+    flex-direction: column;
+    // Resserre l'espace entre les elements empiles.
+    gap: 0.4rem;
+  }
+}

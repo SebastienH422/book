@@ -1,0 +1,83 @@
+// Couleurs globales du site ; modifiez ces valeurs pour changer le theme clair.
+:root {
+  // Choisit la palette de controles native du navigateur.
+  color-scheme: light;
+  // Definit le fond principal des pages.
+  --page-bg: #ffffff;
+  // Definit le fond discret des zones secondaires.
+  --surface: #f8fafc;
+  // Definit le fond plus marque des blocs de code.
+  --surface-raised: #f1f5f9;
+  // Definit la couleur du texte courant.
+  --text: #1f2937;
+  // Definit la couleur des titres.
+  --heading: #172554;
+  // Definit la couleur des textes secondaires.
+  --muted: #64748b;
+  // Definit la couleur des bordures.
+  --border: #e2e8f0;
+  // Definit la couleur normale des liens.
+  --link: #155799;
+  // Definit la couleur des liens au survol.
+  --link-hover: #103f70;
+  // Definit le debut du degrade de l'en-tete.
+  --header-bg: #155799;
+  // Definit la fin du degrade de l'en-tete.
+  --header-bg-end: #103f70;
+  // Definit la couleur du texte de l'en-tete.
+  --header-text: #ffffff;
+  // Definit le fond du pied de page.
+  --footer-bg: #103f70;
+  // Definit la couleur du texte du pied de page.
+  --footer-text: #ffffff;
+  // Definit le fond du lien de navigation actif.
+  --active-bg: #eaf2fb;
+  // Definit le texte du lien de navigation actif.
+  --active-text: #103f70;
+  // Definit la couleur des indicateurs de focus clavier.
+  --focus: #fbbf24;
+  // Definit la couleur du texte dans les blocs de code.
+  --code-text: #172554;
+}
+
+// Palette sombre ; ces valeurs remplacent celles du theme clair quand le theme est actif.
+:root[data-theme="dark"] {
+  // Indique au navigateur d'utiliser ses controles natifs en mode sombre.
+  color-scheme: dark;
+  // Definit le fond principal en mode sombre.
+  --page-bg: #111827;
+  // Definit le fond discret en mode sombre.
+  --surface: #1f2937;
+  // Definit le fond marque des blocs en mode sombre.
+  --surface-raised: #273449;
+  // Definit le texte courant en mode sombre.
+  --text: #e5e7eb;
+  // Definit les titres en mode sombre.
+  --heading: #f1f5f9;
+  // Definit les textes secondaires en mode sombre.
+  --muted: #b6c2d1;
+  // Definit les bordures en mode sombre.
+  --border: #3b485b;
+  // Definit les liens en mode sombre.
+  --link: #93c5fd;
+  // Definit les liens survoles en mode sombre.
+  --link-hover: #bfdbfe;
+  // Definit le debut du degrade d'en-tete en mode sombre.
+  --header-bg: #111827;
+  // Definit la fin du degrade d'en-tete en mode sombre.
+  --header-bg-end: #1e293b;
+  // Definit le texte d'en-tete en mode sombre.
+  --header-text: #f8fafc;
+  // Definit le fond de pied de page en mode sombre.
+  --footer-bg: #0b1220;
+  // Definit le texte de pied de page en mode sombre.
+  --footer-text: #e5e7eb;
+  // Definit le fond du lien actif en mode sombre.
+  --active-bg: #263b55;
+  // Definit le texte du lien actif en mode sombre.
+  --active-text: #dbeafe;
+  // Conserve un indicateur de focus visible en mode sombre.
+  --focus: #fbbf24;
+  // Definit le texte des blocs de code en mode sombre.
+  --code-text: #e2e8f0;
+}

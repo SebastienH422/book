@@ -1,0 +1,11 @@
+// Respecte la preference systeme qui demande de limiter les animations.
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    // Desactive le defilement anime pour respecter la preference de mouvement reduit.
+    scroll-behavior: auto !important;
+    // Raccourcit les transitions pour limiter les animations non essentielles.
+    transition-duration: 0.01ms !important;
+  }
+}

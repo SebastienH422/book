@@ -1,0 +1,22 @@
+// Mise en page partagee par les contenus interieurs de l'en-tete et du pied de page.
+.header-inner,
+.footer-inner {
+  // Aligne les elements interieurs sur une ligne flexible.
+  display: flex;
+  // Etire la zone jusqu'a la largeur disponible sans depasser le conteneur.
+  width: 100%;
+  // Limite la largeur des contenus interieurs sur les grands ecrans.
+  max-width: 1200px;
+  // Garantit une hauteur minimale coherente entre les deux zones.
+  min-height: 72px;
+  // Centre le contenu horizontalement dans la page.
+  margin: 0 auto;
+  // Ajoute de l'espace interieur autour des contenus.
+  padding: 0.8rem 1.5rem;
+  // Centre verticalement les elements de la ligne.
+  align-items: center;
+  // Ecarte les elements aux deux extremites de la ligne.
+  justify-content: space-between;
+  // Garde un espace entre les elements flexibles.
+  gap: 1.5rem;
+}

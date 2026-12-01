@@ -1,0 +1,183 @@
+// Apparence et disposition de l'en-tete, de la marque et des commandes de navigation.
+.site-header {
+  // Applique la couleur de texte dediee a l'en-tete.
+  color: var(--header-text);
+  // Cree le degrade de fond de l'en-tete.
+  background: linear-gradient(120deg, var(--header-bg-end), var(--header-bg));
+}
+
+.brand {
+  // Aligne le symbole et le nom du site dans une ligne flexible.
+  display: inline-flex;
+  // Empeche la marque de se retrecir face aux autres commandes.
+  flex: 0 0 auto;
+  // Centre verticalement le symbole et le nom.
+  align-items: center;
+  // Espace le symbole du nom du site.
+  gap: 0.7rem;
+  // Utilise la couleur de texte de l'en-tete pour la marque.
+  color: var(--header-text);
+  // Met en valeur le nom du site.
+  font-size: 1.15rem;
+  // Affiche le nom du site en gras.
+  font-weight: 700;
+  // Retire le soulignement habituel des liens de marque.
+  text-decoration: none;
+
+  &:hover {
+    // Conserve la couleur de la marque au survol.
+    color: var(--header-text);
+  }
+}
+
+.brand-mark {
+  // Centre le caractere de la marque dans une grille.
+  display: grid;
+  // Definit la largeur du carre de marque.
+  width: 2.2rem;
+  // Definit la hauteur du carre de marque.
+  height: 2.2rem;
+  // Centre le caractere dans le carre.
+  place-items: center;
+  // Dessine un contour leger autour du carre.
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  // Arrondit les coins du carre de marque.
+  border-radius: 0.55rem;
+  // Ajoute un fond translucide au carre de marque.
+  background: rgba(255, 255, 255, 0.12);
+}
+
+// Elements de navigation et de commandes places sur une ligne.
+.header-controls,
+.header-nav,
+.header-actions,
+.language-switch {
+  // Active l'alignement flexible horizontal.
+  display: flex;
+  // Aligne verticalement les liens et commandes.
+  align-items: center;
+}
+
+.header-controls {
+  // Aligne les commandes vers la droite de l'en-tete.
+  justify-content: flex-end;
+  // Separe la navigation des commandes de langue et de theme.
+  gap: 1.2rem;
+}
+
+.header-nav {
+  // Autorise les liens a passer sur plusieurs lignes si necessaire.
+  flex-wrap: wrap;
+  // Definit l'espace entre les liens de navigation.
+  gap: 0.25rem 1rem;
+}
+
+.header-nav a {
+  // Agrandit la zone verticale cliquable des liens.
+  padding: 0.35rem 0;
+  // Affiche les liens avec un blanc legerement attenue.
+  color: rgba(255, 255, 255, 0.86);
+  // Retire le soulignement par defaut des liens de navigation.
+  text-decoration: none;
+
+  &:hover,
+  &[aria-current="page"] {
+    // Renforce la lisibilite du lien survole ou de la page courante.
+    color: var(--header-text);
+    // Souligne le lien survole ou actif pour le reperer.
+    text-decoration: underline;
+    // Place le soulignement un peu plus bas que le texte.
+    text-underline-offset: 0.35rem;
+  }
+}
+
+.header-actions {
+  // Empeche les boutons de l'en-tete de se retrecir.
+  flex: 0 0 auto;
+  // Espace le choix de langue du bouton de theme.
+  gap: 0.45rem;
+}
+
+.language-switch {
+  // Rapproche les deux liens de changement de langue.
+  gap: 0.2rem;
+}
+
+// Style commun des commandes de langue et de changement de theme.
+.language-link,
+.theme-toggle {
+  // Centre l'icone ou le drapeau dans une grille.
+  display: grid;
+  // Definit la largeur reguliere des commandes.
+  width: 2.55rem;
+  // Definit la hauteur reguliere des commandes.
+  height: 2.55rem;
+  // Supprime le remplissage natif des boutons.
+  padding: 0;
+  // Centre le contenu dans la zone cliquable.
+  place-items: center;
+  // Reserve une bordure sans l'afficher au repos.
+  border: 1px solid transparent;
+  // Arrondit les coins des commandes.
+  border-radius: 0.55rem;
+  // Utilise le texte clair de l'en-tete.
+  color: var(--header-text);
+  // Laisse apparaitre le fond de l'en-tete au repos.
+  background: transparent;
+  // Signale que la commande est cliquable.
+  cursor: pointer;
+  // Retire le soulignement des liens de langue.
+  text-decoration: none;
+  // Anime doucement le fond, la bordure et le deplacement au survol.
+  transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+
+  &:hover {
+    // Rend la bordure visible au survol.
+    border-color: rgba(255, 255, 255, 0.38);
+    // Ajoute un leger fond au survol.
+    background: rgba(255, 255, 255, 0.14);
+    // Souleve legerement la commande au survol.
+    transform: translateY(-1px);
+  }
+}
+
+.language-link {
+  // Agrandit les drapeaux dans leurs boutons.
+  font-size: 1.25rem;
+  // Evite que l'interligne ne modifie la hauteur du bouton.
+  line-height: 1;
+
+  &.is-active {
+    // Signale la langue active par une bordure claire.
+    border-color: rgba(255, 255, 255, 0.72);
+    // Signale la langue active par un fond plus visible.
+    background: rgba(255, 255, 255, 0.18);
+  }
+}
+
+.theme-toggle {
+  // Rend le contour du bouton de theme visible meme au repos.
+  border-color: rgba(255, 255, 255, 0.32);
+}
+
+.theme-icon {
+  // Definit la largeur des icones soleil et lune.
+  width: 1.3rem;
+  // Definit la hauteur des icones soleil et lune.
+  height: 1.3rem;
+}
+
+.theme-icon--sun {
+  // Cache le soleil par defaut, en theme clair.
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-icon--moon {
+  // Cache la lune lorsque le theme sombre est actif.
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-icon--sun {
+  // Affiche le soleil lorsque le theme sombre est actif.
+  display: block;
+}

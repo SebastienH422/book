@@ -1,0 +1,32 @@
+// Aides de navigation et de focus utiles aux personnes utilisant le clavier.
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  // Signale clairement l'element actuellement selectionne au clavier.
+  outline: 3px solid var(--focus);
+  // Separe l'indicateur de focus du contour de l'element.
+  outline-offset: 3px;
+}
+
+.skip-link {
+  // Permet de placer le lien d'acces direct au-dessus du contenu.
+  position: absolute;
+  // Affiche le lien au-dessus du reste lorsqu'il devient visible.
+  z-index: 2;
+  // Cache le lien au-dessus de la fenetre tant qu'il n'a pas le focus.
+  top: -4rem;
+  // Aligne le lien avec la marge gauche de la page.
+  left: 1rem;
+  // Ajoute un espace interieur autour du texte du lien.
+  padding: 0.5rem 0.8rem;
+  // Maintient le texte lisible sur le fond fonce.
+  color: #fff;
+  // Donne au lien cache un fond contrastant quand il apparait.
+  background: #103f70;
+
+  &:focus {
+    // Affiche le lien d'acces direct quand il est selectionne au clavier.
+    top: 1rem;
+  }
+}
+
