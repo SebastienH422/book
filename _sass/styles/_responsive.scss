@@ -17,9 +17,7 @@
   }
 
   .page-shell {
-    // Conserve la colonne laterale a 112,5 px sur les ecrans moyens.
-    grid-template-columns: 112.5px minmax(0, 1fr);
-    // Resserre l'espace entre la barre laterale et l'article.
+    // Resserre l'espace entre le sidebar et l'article.
     gap: 2rem;
   }
 }
@@ -51,28 +49,18 @@
   }
 
   .page-shell {
-    // Laisse la hauteur de la zone principale s'adapter au contenu.
-    min-height: auto;
-    // Reduit les marges interieures de la page sur petit ecran.
-    padding: 1.5rem 1rem 2.5rem;
-    // Empile la barre laterale et l'article dans une seule colonne.
-    grid-template-columns: minmax(0, 1fr);
-    // Definit un espacement compact entre les zones empilees.
-    gap: 1.5rem;
+    // Resserre l'espace entre le sidebar et l'article sans les empiler.
+    gap: 1rem;
+  }
+
+  .content {
+    // Conserve un retrait de lecture autour de l'article sur petit ecran.
+    padding: 1.5rem 1rem 2.5rem 0;
   }
 
   .content h1 {
     // Reduit la taille du titre principal sur petit ecran.
     font-size: 2rem;
-  }
-
-  .sidebar {
-    // Retire les marges laterales et garde un espacement sous la navigation.
-    padding: 0 0 1rem;
-    // Retire la bordure laterale qui n'est plus adaptee a une colonne.
-    border-right: 0;
-    // Separe la navigation de l'article par une bordure horizontale.
-    border-bottom: 1px solid var(--border);
   }
 
   .nav-group ul {

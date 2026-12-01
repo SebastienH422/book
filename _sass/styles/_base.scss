@@ -12,6 +12,12 @@ html {
 body {
   // Supprime la marge native autour de la page.
   margin: 0;
+  // Empile l'en-tete, la zone centrale et le pied de page.
+  display: flex;
+  // Place l'en-tete en haut et le pied de page en bas de la page.
+  flex-direction: column;
+  // Etire la page au moins jusqu'a la hauteur de la fenetre.
+  min-height: 100vh;
   // Applique la couleur de texte generale du theme.
   color: var(--text);
   // Applique le fond general du theme.

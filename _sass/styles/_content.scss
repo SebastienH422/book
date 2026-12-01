@@ -4,6 +4,8 @@
   min-width: 0;
   // Limite la largeur de lecture de l'article.
   max-width: 850px;
+  // Conserve l'espacement de lecture sans ajouter de marge au sidebar.
+  padding: 2.5rem 1.5rem 4rem 0;
 
   h1,
   h2,

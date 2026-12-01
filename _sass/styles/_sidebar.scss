@@ -1,7 +1,40 @@
+// Reglages faciles a modifier pour les largeurs du sidebar.
+// Seuil en dessous duquel la largeur en pourcentage pour petit ecran s'applique.
+$sidebar-small-screen-breakpoint: 480px;
+// Seuil a partir duquel la largeur en pourcentage pour grand ecran s'applique.
+$sidebar-large-screen-breakpoint: 1200px;
+
+:root {
+  // Largeur du sidebar par defaut, en pixels.
+  --sidebar-width-default: 112.5px;
+  // Largeur du sidebar sous le seuil petit ecran, en pourcentage de la fenetre.
+  --sidebar-width-small: 30%;
+  // Largeur du sidebar au-dessus du seuil grand ecran, en pourcentage de la fenetre.
+  --sidebar-width-large: 10%;
+  // Largeur active en l'absence de surcharge responsive.
+  --sidebar-width: var(--sidebar-width-default);
+}
+
+@media (max-width: $sidebar-small-screen-breakpoint) {
+  :root {
+    // Utilise la largeur en pourcentage definie pour les petits ecrans.
+    --sidebar-width: var(--sidebar-width-small);
+  }
+}
+
+@media (min-width: $sidebar-large-screen-breakpoint) {
+  :root {
+    // Utilise la largeur en pourcentage definie pour les grands ecrans.
+    --sidebar-width: var(--sidebar-width-large);
+  }
+}
+
 // Navigation laterale : liens, photo et groupes repliables.
 .sidebar {
-  // Aligne la barre laterale sur le haut de son contenu.
-  align-self: start;
+  // Etire le sidebar sur toute la hauteur de la zone centrale.
+  align-self: stretch;
+  // Autorise la colonne a rester a la largeur definie meme si ses liens sont longs.
+  min-width: 0;
   // Ajoute un retrait interieur autour de la navigation.
   padding: 0.5rem 1rem 0.5rem 0;
   // Separe la navigation du contenu principal par une bordure.
@@ -49,8 +82,10 @@
   width: 150px;
   // Empeche la photo de depasser la largeur disponible dans la colonne.
   max-width: 100%;
-  // Definit la hauteur de la photo de profil laterale.
-  height: 200px;
+  // Conserve la forme portrait de la photo quand sa largeur est reduite.
+  aspect-ratio: 3 / 4;
+  // Laisse la hauteur suivre la largeur responsive.
+  height: auto;
   // Recadre la photo sans la deformer.
   object-fit: cover;
   // Arrondit fortement la photo.
